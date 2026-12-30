@@ -49,5 +49,22 @@
       "tagText": "#F2A03D",
       "linkText": "#FFB347"
     }
+  },
+  {
+  "id": "04",
+  "title": "Abloom",
+  "url": "https://ibb.co/DHpYTvJT",
+  "imageUrl": "img/Abloom_ Your Photos in Full Bloom.png",
+  "description": "Completely free gallery with all premium features",
+  "order": 4,
+  "colors": {
+    "topShade": "rgba(5, 5, 15, 0.94)",
+    "bottomPanel": "#0B0920",
+    "titleText": "#F8F7FF",
+    "bodyText": "#D2CDE8",
+    "tagBackground": "rgba(122, 59, 255, 0.18)",
+    "tagText": "#C69AFF",
+    "linkText": "#D63BF0"
   }
+}
 ]
